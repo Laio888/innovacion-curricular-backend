@@ -1,0 +1,7 @@
+﻿services:
+  innovacion curricular bakendinnovacioncurricularbakend:
+    image: innovacion curricular bakendinnovacioncurricularbakend
+    build:
+      context: .
+      dockerfile: Innovacion Curricular Bakend/Dockerfile
+
